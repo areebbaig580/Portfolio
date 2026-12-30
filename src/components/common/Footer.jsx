@@ -43,7 +43,7 @@ const Footer = () => {
                         <FontAwesomeIcon icon={faGithub} />
                         <div>Github</div>
                     </Link>
-                    <Link  className='h-fit w-fit px-2 py-2 bg-white rounded-2xl flex gap-1 items-center cursor-pointer'>
+                    <Link to={'https://www.linkedin.com/in/areeb-baig-9b6b7229a/'} className='h-fit w-fit px-2 py-2 bg-white rounded-2xl flex gap-1 items-center cursor-pointer'>
                         <FontAwesomeIcon icon={faLinkedin} />
                         <div>Linkedin</div>
                     </Link>

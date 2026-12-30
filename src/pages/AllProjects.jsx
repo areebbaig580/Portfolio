@@ -88,33 +88,6 @@ const AllProjects = () => {
         },
 
         {
-            name: "Pomoductivity",
-            img: "/pomoductivity.png",
-            projectType: "Productivity App",
-            projectDescription:
-                "An advanced Pomodoro timer built with HTML, CSS, and JavaScript featuring customizable timers, productivity analytics, session history, and weekly performance tracking.",
-            features: [
-                "Pomodoro timer",
-                "Custom focus durations",
-                "Session history",
-                "Daily productivity statistics",
-                "Weekly analytics",
-                "Interactive charts",
-                "Local data storage"
-            ],
-            techStack: [
-                "HTML",
-                "CSS",
-                "JavaScript",
-                "Chart.js",
-                "Local Storage"
-            ],
-            liveLink: "https://pomoductivity-henna.vercel.app/",
-            repoLink: "https://github.com/areebbaig580/Pomoductivity",
-            bottomRightPanel: "2026 • HTML/CSS/JS • Responsive"
-        },
-
-        {
             name: "Expenso",
             img: "/expenso.png",
             projectType: "Personal Finance Tracker",
