@@ -24,7 +24,7 @@ const RightText = () => {
           </Link>
 
           <Link
-            to="mailto:your-email@example.com"
+            to="mailto:areebbaig580@gmail.com"
             className="rounded-full border border-gray-200 px-6 py-2.5 text-gray-800 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-black hover:bg-black hover:text-white hover:shadow-md"
           >
             Email
