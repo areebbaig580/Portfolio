@@ -13,7 +13,7 @@ import ScrollToTop from './components/common/ScrollToTop'
 const App = () => {
   return (
 
-    <div className='px-2 h-full w-full flex flex-col'>
+    <div className='h-full w-full flex flex-col'>
       <ScrollToTop />
       <Routes>
         <Route path='/' element={<Home />} />

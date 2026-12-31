@@ -12,7 +12,7 @@ const Nav = () => {
       <div className='flex w-full items-center justify-evenly md:justify-end gap-2 md:gap-4 nav-bar'>
         <div className='hover:cursor-pointer transform translate ease duration-300 hover:font-semibold select-none' onClick={() => scrollTo('home')}>Home</div>
         <div className='hover:cursor-pointer transform translate ease duration-300 hover:font-semibold select-none' onClick={() => scrollTo('projects')}>Projects</div>
-        <div className='hover:cursor-pointer transform translate ease duration-300 hover:font-semibold select-none' onClick={() => scrollTo('about')}>About me</div>
+        <div className='hover:cursor-pointer transform translate ease duration-300 hover:font-semibold select-none' onClick={() => scrollTo('about')}>Skills</div>
         <div className='hover:cursor-pointer transform translate ease duration-300 hover:font-semibold select-none' onClick={() => scrollTo('contact')}>Contact me</div>
       </div>
     </div>

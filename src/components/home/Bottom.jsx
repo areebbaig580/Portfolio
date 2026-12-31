@@ -16,7 +16,7 @@ const Bottom = () => {
                 <div className='text-sm md:text-lg text-gray-600 text-center'>Responsive</div>
             </div>
             <div className='h-fit w-fit flex flex-col items-center'>
-                <div className='text-xl md:text-3xl font-semibold'>5+</div>
+                <div className='text-xl md:text-3xl font-semibold'>10+</div>
                 <div className='text-sm md:text-lg text-gray-600 text-center'>Technologies</div>
             </div>
 
