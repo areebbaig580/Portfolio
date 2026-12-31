@@ -1,62 +1,82 @@
-import React from 'react'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+import { Plus } from 'lucide-react';
+import { useState } from 'react'
+import Headings from '../components/common/Headings';
+import StackIcon from 'tech-stack-icons'
 
 const About = () => {
+  const [active, setActive] = useState('frontend');
   return (
-    <div className='h-fit w-full md:px-4 lg:px-10 scroll-mt-18 md:scroll-mt-12 pb-10' id='about'>
-      <div className='uppercase text-4xl md:text-6xl font-semibold mb-5'>About Me</div>
-      <div className='flex flex-col '>
-        <div className='flex flex-col md:flex-row justify-evenly gap-2'>
+    <div className='h-fit w-full md:px-4 lg:px-10 scroll-mt-18 md:scroll-mt-2 pb-15' id='about'>
 
-          <img src="/profile.jpeg" alt="" className='hidden lg:flex h-[30vh] md:w-[14vw] md:h-fit rounded-2xl object-cover object-center ' />
-          <div className='w-full lg:w-[69vw] flex flex-col gap-5 md:gap-2'>
+      <Headings back={'SKILLS'} main={'What I work with?'} />
+      <div className='h-fit w-full flex flex-col items-center mt-5 gap-5'>
+        <div className='h-fit w-[90vw] md:w-[60vw] shadow-lg px-4 py-4 rounded-3xl border border-[#cdcdcd] cursor-pointer'
+          onClick={() => setActive(prev =>
+            prev === 'frontend' ? null : 'frontend')}>
 
-            <div className='md:text-lg border-l px-2 h-fit border-[#999999]'>Hi, I'm Areeb Beg, a B.Tech Computer Science Engineering student at IILM University and a passionate Frontend Developer from India.</div>
-
-            <div className='md:text-lg border-l px-2 h-fit border-[#999999]'>I enjoy transforming ideas into modern, responsive, and user-friendly web applications using HTML, CSS, JavaScript, React, and Tailwind CSS. I'm always exploring new technologies and improving my skills by building real-world projects that solve everyday problems.</div>
-
-            <div className='md:text-lg border-l px-2 h-fit border-[#999999]'>Outside of coding, you'll usually find me working out, travelling, gaming, or learning something new. I'm also fascinated by productivity and efficiency, which inspired me to build applications like Pomoductivity Pro to help people manage their time better.</div>
-
-            <div className='md:text-lg border-l px-2 h-fit border-[#999999]'>I'm currently looking for Frontend Development Internship opportunities where I can contribute, learn from experienced developers, and continue growing as a software engineer.</div>
+          <div className='flex justify-between'>
+            <div className='texty-xl md:text-2xl font-semibold'>FRONTEND</div>
+            <div> <Plus
+              className={`transition-transform duration-300 ease-in-out ${active === 'frontend' ? 'rotate-45' : 'rotate-0'
+                }`}
+            /></div>
+          </div>
+          <div className={active === 'frontend' ? 'hidden' : 'flex text-[#595959]'}>Tap to know my Frontend tech stack</div>
+          <div className={`flex gap-5 ${active === 'frontend' ? 'active-card py-2' : 'inactive-card'}`}>
+            <StackIcon name="html5" className='h-10 w-10' />
+            <StackIcon name="css3" className='h-10 w-10' />
+            <StackIcon name="js" className='h-10 w-10' />
+            <StackIcon name="react" className='h-10 w-10' />
+            <StackIcon name="tailwindcss" className='h-10 w-10' />
+            <StackIcon name="reactrouter" className='h-10 w-10' />
           </div>
         </div>
-        <div className='mt-5 flex flex-col items-center gap-5 mb-5 md:mb-0'>
-          <div className='text-xl md:text-2xl font-semibold'>Quick Facts</div>
 
-          <div className='flex gap-2 justify-evenly h-fit w-full flex-col md:flex-row'>
-            <div className='lg:text-lg h-fit w-full md:w-fit px-4 py-2 rounded-xl'>
-              <div className='text-xl font-bold mb-2'>Information</div>
-              <ul className="list-disc list-outside">
-                <li>Areeb</li>
-                <li>B.Tech Computer Science Engineering</li>
-                <li>IILM University</li>
-                <li>India</li>
-              </ul>
-            </div>
-            <div className='lg:text-lg h-fit w-full md:w-fit px-4 py-2 rounded-xl '>
-              <div className='text-xl font-bold mb-2'>Interests</div>
-              <ul className="list-disc list-outside">
-                <li>Frontend Development</li>
-                <li> UI/UX Design</li>
-                <li>Productivity Systems</li>
-                <li>Fitness</li>
-                <li>Travelling</li>
-              </ul>
-            </div>
-            <div className='lg:text-lg h-fitw-full md:w-fit px-4 py-2 rounded-xl'>
-              <div className='text-xl font-bold mb-2'>Current Goals</div>
-              <ul className="list-disc list-outside">
+        <div className='h-fit w-[90vw] md:w-[60vw] shadow-lg px-4 py-4 rounded-3xl border border-[#cdcdcd] cursor-pointer'
+          onClick={() => setActive(prev =>
+            prev === 'backend' ? null : 'backend')}>
 
-                <li>Landing a Frontend Internship</li>
-                <li>AI Integration in Projects</li>
-                <li>Backend Development</li>
-                <li>Exploring Data Sciemce</li>
-              </ul>
-            </div>
+          <div className='flex justify-between'>
+            <div className='text-xl md:text-2xl font-semibold'>BACKEND</div>
+            <div> <Plus
+              className={`transition-transform duration-300 ease-in-out ${active === 'backend' ? 'rotate-45' : 'rotate-0'
+                }`}
+            /></div>
+          </div>
+          <div className={active === 'backend' ? 'hidden' : 'flex text-[#595959]'}>Tap to know my Backend tech stack</div>
+          <div className={`flex gap-5 ${active === 'backend' ? 'active-card py-2' : 'inactive-card'}`}>
+            <StackIcon name="nodejs" className='h-10 w-10' />
+            <StackIcon name="expressjs" className='h-10 w-10' />
+            <StackIcon name="mongoose" className='h-10 w-10' />
+            <StackIcon name="mongodb" className='h-10 w-10' />
           </div>
         </div>
+
+        <div className='h-fit w-[90vw] md:w-[60vw] shadow-lg px-4 py-4 rounded-3xl border border-[#cdcdcd] cursor-pointer'
+          onClick={() => setActive(prev =>
+            prev === 'tools' ? null : 'tools')}>
+
+          <div className='flex justify-between'>
+            <div className='text-xl md:text-2xl font-semibold'>TOOLS</div>
+            <div> <Plus
+              className={`transition-transform duration-300 ease-in-out ${active === 'tools' ? 'rotate-45' : 'rotate-0'
+                }`}
+            /></div>
+          </div>
+          <div className={active === 'tools' ? 'hidden' : 'flex text-[#595959]'}>Tap to know my Tools stack</div>
+          <div className={`flex gap-5 ${active === 'tools' ? 'active-card py-2' : 'inactive-card'}`}>
+            <StackIcon name="git" className='h-10 w-10' />
+            <StackIcon name="github" className='h-10 w-10' />
+            <StackIcon name="vscode" className='h-10 w-10' />
+            <StackIcon name="vitejs" className='h-10 w-10' />
+            <StackIcon name="axios" className='h-10 w-10' />
+            <StackIcon name="chartjs" className='h-10 w-10' />
+          </div>
+        </div>
+
+
       </div>
-    </div>
+    </div >
   )
 }
 
