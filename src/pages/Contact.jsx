@@ -5,7 +5,7 @@ import { faEnvelope, faPhone } from '@fortawesome/free-solid-svg-icons'
 
 const Contact = () => {
   return (
-    <div className='flex flex-col scroll-mt-5' id='contact'>
+    <div className='flex flex-col scroll-mt-5 px-2' id='contact'>
       <div className='flex flex-col items-center h-[10vh] md:h-[22vh]'>
         <div className='absolute h-[20vh]'>
           <div className='relative top-6 text-6xl md:text-9xl font-bold text-neutral-100 select-none '>CONTACT</div>

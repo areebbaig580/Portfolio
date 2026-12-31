@@ -48,7 +48,7 @@ const Projects = () => {
     },
   ];
   return (
-    <div className='min-h-[70vh] w-full flex  xl:px-4 2xl:px-8 flex-col items-center mb-4 scroll-mt-10 md:scroll-mt-0 relative bg-[#F7F7F7]' id='projects'>
+    <div className='min-h-[70vh] w-full flex  xl:px-4 2xl:px-8 flex-col items-center mb-4 scroll-mt-10 md:scroll-mt-0 relative bg-[#F7F7F7] px-2' id='projects'>
       <div className='flex flex-col items-center h-[14vh] md:h-[14vh] lg:h-[14vh] xl:h-[16vh]'>
         <div className='absolute'>
           <div className='relative top-6 text-7xl md:text-9xl font-bold text-neutral-200 select-none '>PROJECTS</div>

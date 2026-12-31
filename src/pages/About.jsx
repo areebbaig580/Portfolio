@@ -6,7 +6,7 @@ import StackIcon from 'tech-stack-icons'
 const About = () => {
   const [active, setActive] = useState('frontend');
   return (
-    <div className='h-fit w-full md:px-4 lg:px-10 scroll-mt-18 md:scroll-mt-2 pb-15' id='about'>
+    <div className='h-fit w-full md:px-4 lg:px-10 scroll-mt-18 md:scroll-mt-2 pb-15 px-2' id='about'>
 
       <Headings back={'SKILLS'} main={'What I work with?'} />
       <div className='h-fit w-full flex flex-col items-center mt-5 gap-5'>
