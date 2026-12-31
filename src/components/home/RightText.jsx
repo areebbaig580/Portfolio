@@ -1,7 +1,4 @@
 import { Link } from 'react-router-dom'
-import Available from '../common/Available'
-
-import Technologies from './Technologies'
 
 const RightText = () => {
   return (
@@ -34,7 +31,7 @@ const RightText = () => {
           </Link>
         </div>
       </div>
-      {/* <Technologies/> */}
+     
     </div>
   )
 }
