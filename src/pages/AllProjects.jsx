@@ -6,6 +6,36 @@ import ProjectCard from '../components/project/ProjectCard'
 const AllProjects = () => {
     const projects = [
         {
+            name: "Musicly [In Production]",
+            img: "/musicly.png",
+            projectType: "Full Stack Music Streaming Platform",
+            projectDescription:
+                "A full-stack music streaming application designed to provide users with a seamless music experience, featuring role-based authentication, artist and user accounts, album management, and persistent user sessions.",
+            features: [
+                "User & artist registration",
+                "Role-based authentication",
+                "Persistent login sessions",
+                "Artist account management",
+                "Album-based music browsing",
+                "Music library management",
+                "RESTful API integration",
+                "MongoDB database integration",
+                "Responsive user interface",
+            ],
+            techStack: [
+                "React",
+                "Vite",
+                "Tailwind CSS",
+                "Node.js",
+                "Express.js",
+                "MongoDB",
+                "Mongoose",
+            ],
+            liveLink: "",
+            repoLink: "https://github.com/areebbaig580/Musicly",
+            bottomRightPanel: "2026 • Full Stack • In Production",
+        },
+        {
             name: "Movies Hub",
             img: "/movie-app.png",
             projectType: "Movie Discovery App",
